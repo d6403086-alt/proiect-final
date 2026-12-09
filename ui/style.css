@@ -1,2 +1,8 @@
-body { font-family: serif; margin: 20px; }
-input { display: block; margin: 8px 0; }
+body { font-family: "Segoe UI", Arial, sans-serif; margin: 0; background: #eef2f7; color: #1f2937; }
+main { max-width: 420px; margin: 48px auto; padding: 28px 32px; background: #fff; border-radius: 14px; box-shadow: 0 6px 24px rgba(31, 41, 55, .12); }
+h1 { margin: 0 0 18px; font-size: 26px; color: #1d4ed8; }
+label { font-size: 14px; color: #4b5563; }
+input { display: block; width: 100%; box-sizing: border-box; margin: 6px 0 14px; padding: 10px 12px; font-size: 16px; border: 1px solid #cbd5e1; border-radius: 8px; }
+button { padding: 10px 22px; font-size: 16px; color: #fff; background: #1d4ed8; border: 0; border-radius: 8px; cursor: pointer; }
+button:hover { background: #1e40af; }
+#rezultat { margin: 18px 0 0; padding: 12px; font-size: 18px; font-weight: 600; background: #dbeafe; border-radius: 8px; text-align: center; }
