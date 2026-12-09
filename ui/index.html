@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <title>Calculator de medii</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Calculator de medii</h1>
+    <label for="note">Note (separate prin virgulă)</label>
+    <input id="note" value="9, 8, 10, 7">
+    <button id="calc">Calculează</button>
+    <p id="rezultat">Media: 8.5</p>
+  </main>
+  <script>
+    document.getElementById('calc').onclick = function () {
+      var n = document.getElementById('note').value.split(',').map(Number);
+      var m = n.reduce(function (a, b) { return a + b; }, 0) / n.length;
+      document.getElementById('rezultat').textContent = 'Media: ' + m.toFixed(2);
+    };
+  </script>
+</body>
+</html>
